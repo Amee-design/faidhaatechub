@@ -8,6 +8,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        navy: { DEFAULT: "#102653", deep: "#0B1B3D", line: "#1E3566", soft: "#16306A" },
+        royal: "#0845B5",
+        bright: "#0875F5",
+        purple: "#5720D5",
+        ink: { 2: "#3C4760", muted: "#5B6478" },
+        mist: "#F3F6FC",
+        line: { DEFAULT: "#E7EBF3", 2: "#D9DFEA" },
         fih: {
           "hub-blue": "#00AEEF",
           "deep-black": "#1A1A1A",

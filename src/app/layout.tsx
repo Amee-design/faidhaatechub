@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
-import { Noto_Sans, Oswald } from "next/font/google";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
+import "@fontsource/inter-tight/400.css";
+import "@fontsource/inter-tight/500.css";
+import "@fontsource/inter-tight/600.css";
+import "@fontsource/inter-tight/700.css";
+import "@fontsource/inter-tight/800.css";
+import "@fontsource/instrument-serif/400.css";
+import "@fontsource/instrument-serif/400-italic.css";
+import Header from "@/components/site/Header";
+import Footer from "@/components/site/Footer";
+import MotionProvider from "@/components/site/MotionProvider";
 import "./globals.css";
 
-const notoSans = Noto_Sans({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-noto-sans" });
-const oswald = Oswald({ subsets: ["latin"], variable: "--font-oswald" });
-
 export const metadata: Metadata = {
-  title: "Faidhaa Innovation Hub",
-  description: "Bridging Technology, Innovation, and Inclusive Economic Empowerment in Nigeria.",
+  title: {
+    default: "Faidhaa Innovation Hub · AI-powered transformation, built for Africa",
+    template: "%s · Faidhaa Innovation Hub",
+  },
+  description:
+    "An AI-powered digital transformation and managed technology partner helping people, businesses and governments across Africa build, secure and scale what comes next.",
 };
 
 export default function RootLayout({
@@ -44,7 +52,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         />
         {/* End Google Tag Manager */}
       </head>
-      <body className={`${notoSans.variable} ${oswald.variable} font-sans bg-fih-deep-black text-fih-inclusive-white flex flex-col min-h-screen selection:bg-fih-hub-blue selection:text-white`}>
+      <body>
         {/* Google Tag Manager (noscript) */}
         <noscript>
           <iframe
@@ -55,11 +63,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           />
         </noscript>
         {/* End Google Tag Manager (noscript) */}
-        <Navbar />
-        <main className="flex-grow flex flex-col relative w-full overflow-hidden">
-          {children}
-        </main>
-        <Footer />
+        <MotionProvider>
+          <div className="min-h-screen">
+            <Header />
+            <main>{children}</main>
+            <Footer />
+          </div>
+        </MotionProvider>
       </body>
     </html>
   );

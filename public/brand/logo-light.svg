@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="48" viewBox="0 0 232 48" role="img" aria-label="Faidhaa Innovation Hub">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0875F5"/>
+      <stop offset=".55" stop-color="#0845B5"/>
+      <stop offset="1" stop-color="#5720D5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#g)"/>
+  <path d="M16 13h18v5.5H22v5h10v5.4H22V36h-6z" fill="#fff"/>
+  <circle cx="35" cy="34" r="3" fill="#fff"/>
+  <text x="58" y="22" font-family="Inter Tight, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="-.4" fill="#FFFFFF">Faidhaa</text>
+  <text x="58" y="40" font-family="Inter Tight, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing=".3" fill="#9CB0D6">Innovation Hub</text>
+</svg>
