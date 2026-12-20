@@ -12,7 +12,7 @@ export default function Footer() {
         <Reveal className="grid gap-10" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))" }}>
           <div className="span2 flex min-w-0 flex-col gap-5" style={{ gridColumn: "span 2" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/logo-light.svg" alt="Faidhaa Innovation Hub" className="h-12 w-auto self-start" />
+            <img src="/brand/logo-light.png" alt="Faidhaa Innovation Hub" className="h-12 w-auto self-start" />
             <p className="m-0 max-w-[380px] text-[15px] leading-relaxed">
               Bridging digital gaps, building capacity and accelerating inclusive digital transformation across Africa and beyond.
             </p>

@@ -22,7 +22,7 @@ const PRACTICES: Practice[] = [
     id: "ai", label: "01 · AI & Intelligent Systems", title: "Products that think and scale.",
     body: "We design and build AI-powered platforms around your data and the way your teams already work.",
     items: ["AI chatbots & virtual assistants", "Predictive analytics", "Recommendation engines", "Computer vision", "Natural language processing", "Generative AI tools", "AI dashboards & automation", "Enterprise AI integrations"],
-    img: IMG.svcAi, alt: "Professional woman working on a laptop",
+    img: IMG.svcAi, alt: "Women at computers during a Faidhaa ICT training in Abuja",
   },
   {
     id: "transform", label: "02 · Digital Transformation & Managed IT", title: "A long-term technology operations partner.",

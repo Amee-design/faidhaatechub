@@ -52,7 +52,7 @@ export default function Header() {
       <nav className="wrap flex items-center justify-between gap-6 py-3.5" aria-label="Main">
         <Link href="/" aria-label="Faidhaa Innovation Hub home" className="shrink-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/logo.svg" alt="Faidhaa Innovation Hub" className="block h-10 w-auto" />
+          <img src="/brand/logo.png" alt="Faidhaa Innovation Hub" className="block h-12 w-auto" />
         </Link>
 
         <div className="hidden gap-2 md:flex">

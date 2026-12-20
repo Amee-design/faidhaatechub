@@ -79,7 +79,7 @@ export default function AboutPage() {
       <section className="wrap">
         <div className="grid gap-2 overflow-hidden rounded-[28px]" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))" }}>
           {[
-            { src: IMG.aboutTeam, alt: "Team gathered around a laptop in a bright classroom" },
+            { src: IMG.aboutTeam, alt: "Women learning together in a Faidhaa classroom" },
             { src: IMG.aboutSchool, alt: "Nigerian secondary school students at a Faidhaa education programme" },
             { src: IMG.aboutWomen, alt: "African women collaborating around a tablet" },
           ].map((im, i) => (

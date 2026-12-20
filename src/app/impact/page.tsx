@@ -69,7 +69,7 @@ export default function ImpactPage() {
 
       <section className="wrap py-[100px]">
         <div className="grid items-center gap-14" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(320px,1fr))" }}>
-          <RevealImage src={IMG.impactSpeaker} alt="Woman presenting to a room with a microphone" className="rounded-[28px]" imgStyle={{ aspectRatio: "5/4" }} />
+          <RevealImage src={IMG.impactSpeaker} alt="Facilitator addressing participants at a Faidhaa training session" className="rounded-[28px]" imgStyle={{ aspectRatio: "5/4" }} />
           <Stagger className="flex flex-col gap-6" gap={0.1}>
             <StaggerItem className="eyebrow">Have a project in mind?</StaggerItem>
             <StaggerItem>
