@@ -9,6 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/inter-tight": "^5.3.1",
     "aos": "^2.3.4",
     "chart.js": "^4.5.0",
     "clsx": "^2.1.1",
