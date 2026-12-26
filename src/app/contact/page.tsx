@@ -12,8 +12,8 @@ const tileLabel = "text-[13px] font-semibold uppercase tracking-[.08em] text-roy
 
 const WAYS = [
   { k: "For organisations", t: "Build or transform", d: "AI products, managed IT, cybersecurity and digital growth.", cta: "See services →", href: "/services" },
-  { k: "For teams", t: "Train your people", d: "Corporate and public-sector AI, data and digital skills programmes.", cta: "Training →", href: "/services#training" },
-  { k: "For learners", t: "Join a cohort", d: "Data, coding and creative tracks, with scholarships for women and PWDs.", cta: "Apply for training →", href: "/contact?topic=Joining%20a%20cohort" },
+  { k: "For teams", t: "Train your people", d: "Corporate and public-sector AI, data and digital skills programmes.", cta: "Corporate training →", href: "/courses#corporate" },
+  { k: "For learners", t: "Join a cohort", d: "Data, coding and creative tracks, with scholarships for women and PWDs.", cta: "Explore courses →", href: "/courses#professional" },
   { k: "For funders", t: "Partner or invest", d: "Sponsor a programme, co-design impact projects or join our growth.", cta: "Request our deck →", href: "/contact?topic=Investment", dark: true },
 ];
 

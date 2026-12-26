@@ -9,6 +9,7 @@ import { EASE } from "./motion";
 export const NAV = [
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
+  { label: "Courses", href: "/courses" },
   { label: "Impact", href: "/impact" },
   { label: "Contact", href: "/contact" },
 ];
