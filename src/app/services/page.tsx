@@ -119,6 +119,9 @@ export default function ServicesPage() {
               <a className="pill" href={`#${p.id}`}>{SHORT[p.id]}</a>
             </StaggerItem>
           ))}
+          <StaggerItem as="span">
+            <Link className="pill" href="/courses">View courses &amp; fees →</Link>
+          </StaggerItem>
         </Stagger>
       </section>
 

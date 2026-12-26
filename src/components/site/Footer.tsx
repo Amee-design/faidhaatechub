@@ -14,12 +14,13 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/logo-light.png" alt="Faidhaa Innovation Hub" className="h-12 w-auto self-start" />
             <p className="m-0 max-w-[380px] text-[15px] leading-relaxed">
-              Bridging digital gaps, building capacity and accelerating inclusive digital transformation across Africa and beyond.
+              Bridging the digital divide. Building capabilities. Transforming ideas into impact.
             </p>
           </div>
           <div className="flex flex-col gap-3 text-[15px]">
             <strong className="font-semibold text-white">Company</strong>
             <Link href="/about" className={linkCls}>About</Link>
+            <Link href="/courses" className={linkCls}>Courses</Link>
             <Link href="/impact" className={linkCls}>Impact &amp; projects</Link>
             <Link href="/contact" className={linkCls}>Careers &amp; cohorts</Link>
             <Link href="/contact" className={linkCls}>Contact</Link>

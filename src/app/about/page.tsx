@@ -5,6 +5,39 @@ import { IMG } from "@/lib/site-data";
 
 export const metadata: Metadata = { title: "About" };
 
+const STRATEGIC_FOCUS = [
+  {
+    n: "01",
+    title: "Digital Education",
+    desc: "Making quality technology and professional skills training accessible to all.",
+    bg: "#0875F5",
+  },
+  {
+    n: "02",
+    title: "Innovation & Technology",
+    desc: "Developing practical, scalable digital solutions for real-world challenges.",
+    bg: "#0845B5",
+  },
+  {
+    n: "03",
+    title: "Enterprise Development",
+    desc: "Equipping individuals and businesses to innovate, launch and grow.",
+    bg: "#5720D5",
+  },
+  {
+    n: "04",
+    title: "Inclusive Opportunities",
+    desc: "Expanding access for youth, women, girls and persons with disabilities.",
+    bg: "#0845B5",
+  },
+  {
+    n: "05",
+    title: "Sustainable Impact",
+    desc: "Using technology to advance economic opportunities and sustainable development.",
+    bg: "#102653",
+  },
+];
+
 const PRINCIPLES = [
   {
     bg: "#0875F5",
@@ -70,7 +103,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={0.6}>
             <p className="m-0 text-lg leading-relaxed text-ink-2">
-              We empower individuals, businesses and organisations through AI, technology education, corporate training, multimedia, custom technology solutions, digital innovation and managed IT services, with practical systems built for African realities and held to global standards.
+              Faidhaa Innovation Hub is an African technology, digital transformation and enterprise development hub connecting learning, innovation and technology solutions to opportunities that create lasting impact.
             </p>
           </Reveal>
         </div>
@@ -89,19 +122,45 @@ export default function AboutPage() {
       </section>
 
       <section className="wrap py-[110px]">
+        <Reveal className="mb-12 rounded-3xl border border-line bg-white p-10 md:p-12">
+          <span className="eyebrow mb-4 block">Our core purpose</span>
+          <p className="serif m-0 text-navy" style={{ fontSize: "clamp(30px,3.4vw,50px)", lineHeight: 1.1 }}>
+            Bridging the digital divide. Building capabilities. Transforming ideas into impact.
+          </p>
+        </Reveal>
         <Stagger className="grid gap-6" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))" }} gap={0.15}>
-          <StaggerItem className="flex min-h-[320px] flex-col gap-5 rounded-3xl bg-navy p-12 text-white transition-transform duration-500 hover:-translate-y-1">
+          <StaggerItem className="flex min-h-[320px] flex-col gap-5 rounded-3xl bg-navy p-10 text-white transition-transform duration-500 hover:-translate-y-1 md:p-12">
             <span className="eyebrow" style={{ color: "#9CC6FF" }}>Our mission</span>
-            <p className="serif m-0" style={{ fontSize: "clamp(28px,2.6vw,38px)", lineHeight: 1.12 }}>
-              To bridge digital gaps, build capacity, solve real-world challenges and accelerate inclusive digital transformation across Africa and beyond.
+            <p className="m-0 text-lg leading-[1.65] text-[#E6ECF8]">
+              To empower individuals (youth, women/girls and PWD), businesses (private, public, NGO and INGO) and institutions (private and federal) with accessible, practical and industry-relevant technology education, innovative digital solutions and enterprise development opportunities that bridge digital skills gaps, accelerate digital transformation and create pathways to employment, entrepreneurship and sustainable impact.
             </p>
           </StaggerItem>
-          <StaggerItem className="flex min-h-[320px] flex-col gap-5 rounded-3xl bg-mist p-12">
+          <StaggerItem className="flex min-h-[320px] flex-col gap-5 rounded-3xl bg-mist p-10 md:p-12">
             <span className="eyebrow">Our vision</span>
-            <p className="serif m-0" style={{ fontSize: "clamp(28px,2.6vw,38px)", lineHeight: 1.12 }}>
-              To become Africa&apos;s leading AI technology company, with products that power sustainable economic growth.
+            <p className="m-0 text-lg leading-[1.65] text-ink-2">
+              To become a leading African technology and innovation hub driving inclusive digital transformation, nurturing the next generation of technology leaders and building a digitally empowered society where everyone has the opportunity to learn, innovate, create and thrive.
             </p>
           </StaggerItem>
+        </Stagger>
+      </section>
+
+      <section className="wrap pb-[110px]">
+        <Reveal>
+          <div className="eyebrow mb-4">Our strategic focus</div>
+          <h2 className="h-section mb-14 max-w-[820px]">
+            Five pillars driving <span className="serif italic">lasting impact.</span>
+          </h2>
+        </Reveal>
+        <Stagger className="grid gap-5" style={{ gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))" }} gap={0.08}>
+          {STRATEGIC_FOCUS.map((item) => (
+            <StaggerItem key={item.n} className="flex flex-col gap-4 rounded-3xl border border-line bg-white p-7 transition-shadow duration-500 hover:shadow-[0_20px_50px_-24px_rgba(16,38,83,.35)]">
+              <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-sm font-bold text-white" style={{ background: item.bg }}>
+                {item.n}
+              </span>
+              <h3 className="m-0 text-[21px] font-semibold tracking-[-0.02em] text-navy">{item.title}</h3>
+              <p className="m-0 text-[15px] leading-relaxed text-ink-2">{item.desc}</p>
+            </StaggerItem>
+          ))}
         </Stagger>
       </section>
 
